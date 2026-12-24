@@ -108,6 +108,14 @@
                     <key>Enabled</key>
                     <false/>
                     <key>Path</key>
+                    <string>SSDT-PEPFWD.aml</string>
+                </dict>
+                <dict>
+                    <key>Comment</key>
+                    <string></string>
+                    <key>Enabled</key>
+                    <false/>
+                    <key>Path</key>
                     <string>SSDT-LID-PRW0.aml</string>
                 </dict>
                 <dict>
@@ -511,7 +519,7 @@
                     <key>Comment</key>
                     <string>V1.0.1</string>
                     <key>Enabled</key>
-                    <true/>
+                    <false/>
                     <key>ExecutablePath</key>
                     <string></string>
                     <key>MaxKernel</key>
@@ -1049,9 +1057,9 @@
                     <key>BundlePath</key>
                     <string>S0ixStandby.kext</string>
                     <key>Comment</key>
-                    <string>V0.10.8</string>
+                    <string>V0.10.9</string>
                     <key>Enabled</key>
-                    <true/>
+                    <false/>
                     <key>ExecutablePath</key>
                     <string>Contents/MacOS/S0ixStandby</string>
                     <key>MaxKernel</key>
