@@ -1069,7 +1069,7 @@
                     <key>BundlePath</key>
                     <string>WhateverXe.kext</string>
                     <key>Comment</key>
-                    <string>V0.9.0</string>
+                    <string>V0.8.7</string>
                     <key>Enabled</key>
                     <true/>
                     <key>ExecutablePath</key>
@@ -1459,7 +1459,7 @@
                     <key>bluetoothInternalControllerInfo</key>
                     <data>AAAAAAAAAAAAAAAAAAA=</data>
                     <key>boot-args</key>
-                    <string>TSC_sync_margin=0 shda-lang=en alcid=21 -allow3d -disablegfxfirmware -igfxdvmt revcpu=1 revpatch=cpuname -wex-tgl-edp-keep -btleadv -wex‑hotplug -wex-d13-sleep-wells -wex-s0-csb-resync -s0ixd3 -s0ixhdapm -s0ixishpm -s0ixwifipm -s0ixhdapg=0 -s0ixgpureset -s0ixecwake -s0ixecfilter</string>
+                    <string>TSC_sync_margin=0 shda-lang=en alcid=21 -allow3d -disablegfxfirmware -igfxdvmt revcpu=1 revpatch=cpuname -btleadv -wex‑hotplug -wex-d13-sleep-wells -wex-s0-csb-resync -s0ixd3 -s0ixhdapm -s0ixishpm -s0ixwifipm -s0ixhdapg=0 -s0ixgpureset -s0ixecwake -s0ixecfilter</string>
                     <key>csr-active-config</key>
                     <data>AwgAAA==</data>
                     <key>prev-lang:kbd</key>
@@ -1533,7 +1533,7 @@
                 <key>AdviseFeatures</key>
                 <false/>
                 <key>MLB</key>
-                <string>C02012501J9P8PG1H</string>
+                <string></string>
                 <key>MaxBIOSVersion</key>
                 <false/>
                 <key>ProcessorType</key>
@@ -1547,9 +1547,9 @@
                 <key>SystemProductName</key>
                 <string>MacBookPro16,2</string>
                 <key>SystemSerialNumber</key>
-                <string>C02CGCZYML7H</string>
+                <string></string>
                 <key>SystemUUID</key>
-                <string>25AB2E18-279F-4A7C-AAF5-49C61E2D21D3</string>
+                <string></string>
             </dict>
             <key>UpdateDataHub</key>
             <true/>

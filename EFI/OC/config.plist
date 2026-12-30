@@ -1123,7 +1123,7 @@
                     <key>BundlePath</key>
                     <string>S0ixStandby.kext</string>
                     <key>Comment</key>
-                    <string>V0.11.8</string>
+                    <string>V0.13.0</string>
                     <key>Enabled</key>
                     <true/>
                     <key>ExecutablePath</key>
@@ -1459,7 +1459,7 @@
                     <key>bluetoothInternalControllerInfo</key>
                     <data>AAAAAAAAAAAAAAAAAAA=</data>
                     <key>boot-args</key>
-                    <string>TSC_sync_margin=0 shda-lang=en alcid=21 -allow3d -disablegfxfirmware -igfxdvmt revcpu=1 revpatch=cpuname -btleadv -wex‑hotplug -wex-d13-sleep-wells -wex-s0-csb-resync -s0ixd3 -s0ixhdapm -s0ixishpm -s0ixwifipm -s0ixhdapg=0 -s0ixgpureset -s0ixecwake -s0ixecfilter</string>
+                    <string>TSC_sync_margin=0 shda-lang=en alcid=21 -allow3d -disablegfxfirmware -igfxdvmt revcpu=1 revpatch=cpuname -btleadv -wex‑hotplug -wex-d13-sleep-wells -wex-s0-csb-resync -s0ixd3 -s0ixhdapm -s0ixwifipm -s0ixhdapg=0 -s0ixgpureset -s0ixecwake -s0ixecfilter -s0ixtbtdiag -s0ixpcidump</string>
                     <key>csr-active-config</key>
                     <data>AwgAAA==</data>
                     <key>prev-lang:kbd</key>
